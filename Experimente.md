@@ -1,0 +1,1 @@
+(inkl. korrekten Lösungen:) http://staffweb.cms.gre.ac.uk/~wc06/partition/
